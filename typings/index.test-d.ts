@@ -166,7 +166,7 @@ expectType<commander.Command>(
 // example coercion functions from README
 
 function myParseInt(value: string): number {
-  return parseInt(value);
+  return Number.parseInt(value);
 }
 
 function increaseVerbosity(dummyValue: string, previous: number): number {
