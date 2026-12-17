@@ -228,7 +228,7 @@ expectType<commander.Command>(
 ); // deprecated
 
 expectType<commander.Command>(
-  program.requiredOption('-f, --float <number>', 'float argument', parseFloat),
+  program.requiredOption('-f, --float <number>', 'float argument', Number.parseFloat),
 );
 expectType<commander.Command>(
   program.requiredOption(
