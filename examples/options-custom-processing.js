@@ -9,7 +9,7 @@ const program = new Command();
 
 function myParseInt(value) {
   // parseInt takes a string and a radix
-  const parsedValue = parseInt(value, 10);
+  const parsedValue = Number.parseInt(value, 10);
   if (isNaN(parsedValue)) {
     throw new InvalidArgumentError('Not a number.');
   }
