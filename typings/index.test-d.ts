@@ -699,7 +699,7 @@ expectType<commander.Option>(baseOption.env('PORT'));
 
 // argParser
 expectType<commander.Option>(
-  baseOption.argParser((value: string) => parseInt(value)),
+  baseOption.argParser((value: string) => Number.parseInt(value)),
 );
 expectType<commander.Option>(
   baseOption.argParser((value: string, previous: string[]) => {
