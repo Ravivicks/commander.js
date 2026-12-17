@@ -764,7 +764,7 @@ expectType<commander.Argument>(baseArgument.default(60, 'one minute'));
 
 // argParser
 expectType<commander.Argument>(
-  baseArgument.argParser((value: string) => parseInt(value)),
+  baseArgument.argParser((value: string) => Number.parseInt(value)),
 );
 expectType<commander.Argument>(
   baseArgument.argParser((value: string, previous: string[]) => {
