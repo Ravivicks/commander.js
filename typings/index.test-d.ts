@@ -234,7 +234,7 @@ expectType<commander.Command>(
   program.requiredOption(
     '-f, --float <number>',
     'float argument',
-    parseFloat,
+    Number.parseFloat,
     3.2,
   ),
 );
