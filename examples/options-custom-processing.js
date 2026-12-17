@@ -29,7 +29,7 @@ function commaSeparatedList(value) {
 }
 
 program
-  .option('-f, --float <number>', 'float argument', parseFloat)
+  .option('-f, --float <number>', 'float argument', Number.parseFloat)
   .option('-i, --integer <number>', 'integer argument', myParseInt)
   .option(
     '-v, --verbose',
