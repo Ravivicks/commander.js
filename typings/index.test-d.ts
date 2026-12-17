@@ -185,7 +185,7 @@ expectType<commander.Command>(
   program.option('-f, --float <number>', 'float argument', parseFloat),
 );
 expectType<commander.Command>(
-  program.option('-f, --float <number>', 'float argument', parseFloat, 3.2),
+  program.option('-f, --float <number>', 'float argument', Number.parseFloat, 3.2),
 );
 expectType<commander.Command>(
   program.option('-i, --integer <number>', 'integer argument', myParseInt),
